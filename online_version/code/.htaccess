@@ -1,0 +1,5 @@
+# Don't serve the schema, docs or the sample config as files.
+<FilesMatch "\.(sql|md)$|^config\.sample\.php$">
+  Require all denied
+</FilesMatch>
+Options -Indexes
