@@ -6,7 +6,7 @@ PHP + MySQL, no framework, no build step. The pages poll the server about once p
 
 ## Installation
 
-1. Upload the folder to your web space, **into a subdirectory with a name that is hard to guess**, e.g. `/ftc-x7k2/`. The `tests/` folder is not needed.
+1. Upload the content of the `code/` folder to your web space, **into a subdirectory with a name that is hard to guess**, e.g. `/ftc-x7k2/`. The `tests/` folder is not needed.
 2. Create a MySQL database and import `schema.sql`, for example with phpMyAdmin.
 3. Copy `config.sample.php` to `config.php` and fill in:
    - the database credentials;
@@ -20,10 +20,6 @@ Requirements:
 - Apache with `.htaccess` support. With nginx, deny access to `inc/`, `tests/`, `*.sql` and `*.md` yourself.
 - HTTPS is strongly recommended.
 
-**Upgrading from the first version** (before November 10, 2026):
-1. Import `upgrade_v2.sql`.
-2. Make sure `APP_SECRET` is at least 32 characters long.
-3. Optionally add the new settings from `config.sample.php` to your `config.php`. Without them, the defaults apply.
 
 ## Settings in `config.php`
 

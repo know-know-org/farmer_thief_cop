@@ -10,9 +10,9 @@ The game is played several times in slightly different variants. Observing the d
 
 The game is available either as a **card game** (physical cards) or as an **online** game (PHP/MySQL, "online_version" folder) with identical rules.
 
-A *Monte Carlo simulation* of the game is also provided ("simulation" folder).
+For researchers (or other people interested in theory): a *Monte Carlo simulation* of the game is also provided ("simulation" folder).
 
-The documentation can be found here:   
+The **documentation** can be found here:   
 [https://know-know.org/documentation/farmer_thief_cop/index.html](https://know-know.org/documentation/farmer_thief_cop/index.html)
 
 Visit our website for more information on the know-know.org project:
