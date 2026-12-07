@@ -1,4 +1,4 @@
-# Monte Carlo simulation of the Farmer / Thief / Policeman game
+# Monte Carlo simulation of the Farmer / Thief / Cop
 
 `simulation.py` plays the game described in `farmer_thief_policeman.md` many times with players who pick their cards at random (no intelligence), and reports which moves are the most promising.
 
